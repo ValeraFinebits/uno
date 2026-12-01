@@ -11,8 +11,8 @@ Set-PSDebug -Trace 1
 $external_docs = @{
     # use either commit, or branch name to use its latest commit
     "uno.wasm.bootstrap" = @{ ref="dce9bf4aab0d3c1ab3857cec3bb520f9167d3060" }  #latest main commit
-    "uno.themes"         = @{ ref="6dc2a536433f90f4663e1a90ed1a510f33ca1274" }  #latest master commit
-    "uno.toolkit.ui"     = @{ ref="099e7cd1fe9de46fcc30c0d29ee70f87222d0e4c" }  #latest main commit
+    "uno.themes"         = @{ ref="2c91d3f4fe3a35aa0ae843b1a4f6835ad370854f" }  #latest master commit
+    "uno.toolkit.ui"     = @{ ref="5117aac60f443e94884481e0a6e0c9e39ba76310" }  #latest main commit
     "uno.check"          = @{ ref="7548466e85114480d08e6852b60c4564dd1bd998" }  #latest main commit
     "uno.xamlmerge.task" = @{ ref="081dcfa44b5ce24ac0948675e5ee6b781e2107bc" }  #latest main commit
     "figma-docs"         = @{ ref="842a2792282b88586a337381b2b3786e779973b4" }  #latest main commit
@@ -23,7 +23,7 @@ $external_docs = @{
     "uno.samples"        = @{ ref="14a81b438107f110f38c2291ea643106ea90ecc5" }  #latest master commit
     "uno.chefs"          = @{ ref="d3591606dae2e5f4892ab4872a8dd94c2fc9e211" }  #latest main commit
     "hd-docs"            = @{ ref="edd68bb7cc1789d8a1b5e6366579b8c9e65a6732"; dest="studio/Hot Design" } #latest main commit
-    "studio-docs"        = @{ ref="6de50c5689e1de9666db062fe2f063299ee21b33" }  #latest main commit
+    "studio-docs"        = @{ ref="154700c3dc4f46ac3f482f87f183f0dde068a68b" }  #latest main commit
 }
 
 $uno_git_url = "https://github.com/unoplatform/"
